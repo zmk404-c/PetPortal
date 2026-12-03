@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/green_run_8fps.gif",
+  "canvas": [
+    115,
+    90
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "000.png",
+      "duration_ms": 1000
+    },
+    {
+      "file": "001.png",
+      "duration_ms": 1000
+    },
+    {
+      "file": "002.png",
+      "duration_ms": 1000
+    },
+    {
+      "file": "003.png",
+      "duration_ms": 1000
+    }
+  ]
+}

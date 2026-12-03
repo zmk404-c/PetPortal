@@ -1,0 +1,74 @@
+{
+  "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/panda/black_run_8fps.gif",
+  "canvas": [
+    96,
+    96
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "000.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "001.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "002.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "003.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "004.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "005.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "006.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "007.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "008.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "009.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "010.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "011.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "012.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "013.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "014.png",
+      "duration_ms": 130
+    },
+    {
+      "file": "015.png",
+      "duration_ms": 130
+    }
+  ]
+}

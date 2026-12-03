@@ -1,0 +1,22 @@
+﻿桌面宠物 PNG 素材
+
+透明PNG_单张：12 款角色，各 256×256 像素，透明背景，已用最近邻方式按整数倍放大像素画。
+动作PNG_逐帧：柴犬、红狐狸、大熊猫、绿色海龟的待机、走路、跑步图片。每个动作保留原始画布尺寸和帧顺序，避免动作播放时角色抖动。播放顺序.json 中记录了每帧的时间。
+素材总览.png：角色预览图，预览底色不属于角色原图。
+来源与说明/原始GIF：下载的原始动作图片。
+
+来源：VS Code Pets
+https://github.com/tonybaloney/vscode-pets
+原始作者署名：https://github.com/tonybaloney/vscode-pets/blob/main/docs/credits.md
+
+作者：
+狗狗原始素材：NVPH Studio；柴犬素材：Kevin Huang。
+狐狸：Elthen。
+熊猫：Jessie Ferris。
+海龟：enkeefe。
+小黄鸭、玄凤鹦鹉：Marc Duiker。
+其他素材署名以保留的原始作者署名文件及来源仓库为准。
+
+许可：仓库的 MIT 许可与狗狗素材的单独许可均已保留。狗狗目录声明使用 CC BY-ND 4.0（署名、禁止分发改编作品）。素材的具体授权以原作者及来源目录说明为准，不将所有角色一概标为 MIT 或 CC0。
+
+每张图的下载地址和动作信息见 素材清单.json。

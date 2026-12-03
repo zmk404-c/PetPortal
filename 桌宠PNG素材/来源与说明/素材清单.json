@@ -1,0 +1,138 @@
+[
+  {
+    "name": "01_柴犬",
+    "png": "透明PNG_单张\\01_柴犬.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/akita_idle_8fps.gif",
+    "actions": [
+      {
+        "action": "待机",
+        "frames": 8,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/akita_idle_8fps.gif"
+      },
+      {
+        "action": "走路",
+        "frames": 8,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/akita_walk_8fps.gif"
+      },
+      {
+        "action": "跑步",
+        "frames": 8,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/akita_run_8fps.gif"
+      }
+    ]
+  },
+  {
+    "name": "02_黑狗",
+    "png": "透明PNG_单张\\02_黑狗.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/black_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "03_白狗",
+    "png": "透明PNG_单张\\03_白狗.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/white_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "04_红狐狸",
+    "png": "透明PNG_单张\\04_红狐狸.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/fox/red_idle_8fps.gif",
+    "actions": [
+      {
+        "action": "待机",
+        "frames": 5,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/fox/red_idle_8fps.gif"
+      },
+      {
+        "action": "走路",
+        "frames": 8,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/fox/red_walk_8fps.gif"
+      },
+      {
+        "action": "跑步",
+        "frames": 6,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/fox/red_run_8fps.gif"
+      }
+    ]
+  },
+  {
+    "name": "05_白狐狸",
+    "png": "透明PNG_单张\\05_白狐狸.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/fox/white_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "06_大熊猫",
+    "png": "透明PNG_单张\\06_大熊猫.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/panda/black_idle_8fps.gif",
+    "actions": [
+      {
+        "action": "待机",
+        "frames": 10,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/panda/black_idle_8fps.gif"
+      },
+      {
+        "action": "走路",
+        "frames": 32,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/panda/black_walk_8fps.gif"
+      },
+      {
+        "action": "跑步",
+        "frames": 16,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/panda/black_run_8fps.gif"
+      }
+    ]
+  },
+  {
+    "name": "07_棕色熊猫",
+    "png": "透明PNG_单张\\07_棕色熊猫.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/panda/brown_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "08_绿色海龟",
+    "png": "透明PNG_单张\\08_绿色海龟.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/green_idle_8fps.gif",
+    "actions": [
+      {
+        "action": "待机",
+        "frames": 2,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/green_idle_8fps.gif"
+      },
+      {
+        "action": "走路",
+        "frames": 4,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/green_walk_8fps.gif"
+      },
+      {
+        "action": "跑步",
+        "frames": 4,
+        "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/green_run_8fps.gif"
+      }
+    ]
+  },
+  {
+    "name": "09_橙色海龟",
+    "png": "透明PNG_单张\\09_橙色海龟.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/orange_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "10_小白鸡",
+    "png": "透明PNG_单张\\10_小白鸡.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/chicken/white_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "11_小黄鸭",
+    "png": "透明PNG_单张\\11_小黄鸭.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/rubber-duck/yellow_idle_8fps.gif",
+    "actions": []
+  },
+  {
+    "name": "12_玄凤鹦鹉",
+    "png": "透明PNG_单张\\12_玄凤鹦鹉.png",
+    "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/cockatiel/gray_idle_8fps.gif",
+    "actions": []
+  }
+]

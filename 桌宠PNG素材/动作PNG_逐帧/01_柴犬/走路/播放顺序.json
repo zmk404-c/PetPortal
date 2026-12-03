@@ -1,0 +1,42 @@
+{
+  "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/dog/akita_walk_8fps.gif",
+  "canvas": [
+    174,
+    115
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "000.png",
+      "duration_ms": 150
+    },
+    {
+      "file": "001.png",
+      "duration_ms": 200
+    },
+    {
+      "file": "002.png",
+      "duration_ms": 150
+    },
+    {
+      "file": "003.png",
+      "duration_ms": 200
+    },
+    {
+      "file": "004.png",
+      "duration_ms": 150
+    },
+    {
+      "file": "005.png",
+      "duration_ms": 200
+    },
+    {
+      "file": "006.png",
+      "duration_ms": 150
+    },
+    {
+      "file": "007.png",
+      "duration_ms": 200
+    }
+  ]
+}

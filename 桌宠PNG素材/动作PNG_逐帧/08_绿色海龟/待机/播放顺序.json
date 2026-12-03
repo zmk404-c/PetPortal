@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/turtle/green_idle_8fps.gif",
+  "canvas": [
+    115,
+    90
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "000.png",
+      "duration_ms": 250
+    },
+    {
+      "file": "001.png",
+      "duration_ms": 250
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source": "https://github.com/tonybaloney/vscode-pets/blob/main/media/fox/red_run_8fps.gif",
+  "canvas": [
+    92,
+    75
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "000.png",
+      "duration_ms": 120
+    },
+    {
+      "file": "001.png",
+      "duration_ms": 120
+    },
+    {
+      "file": "002.png",
+      "duration_ms": 120
+    },
+    {
+      "file": "003.png",
+      "duration_ms": 120
+    },
+    {
+      "file": "004.png",
+      "duration_ms": 120
+    },
+    {
+      "file": "005.png",
+      "duration_ms": 120
+    }
+  ]
+}
