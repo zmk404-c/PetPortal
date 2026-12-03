@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
@@ -8,31 +9,58 @@ using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Documents;
 using System.Windows.Input;
+using System.Windows.Interop;
 using System.Windows.Media;
+using System.Windows.Media.Animation;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
 namespace PetPortal
 {
+    //圆角窗口
+    public partial class MainWindow : Window
+    {
+        [DllImport("dwmapi.dll")]
+        private static extern int DwmSetWindowAttribute(IntPtr hwnd, int attr, ref int attrValue, int size);
+
+        private const int DWMWA_WINDOW_CORNER_PREFERENCE = 50;
+        private const int DWMWCP_ROUND = 10;    
+
+        public MainWindow()
+        {
+            InitializeComponent();
+            SourceInitialized += (_, __) =>
+            {
+                var hwnd = new WindowInteropHelper(this).Handle;
+                int value = DWMWCP_ROUND;
+                DwmSetWindowAttribute(hwnd, DWMWA_WINDOW_CORNER_PREFERENCE, ref value, sizeof(int));
+            };
+
+            //很高级的特效
+            Opacity = 0;   // 初始透明
+            Loaded += (_, __) =>
+            {
+                var anim = new DoubleAnimation
+                {
+                    From = 0,
+                    To = 1,
+                    Duration = TimeSpan.FromMilliseconds(800),
+                    EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut }
+                };
+                BeginAnimation(OpacityProperty, anim);
+            };
+        }
+    }
     /// <summary>
     /// MainWindow.xaml 的交互逻辑
     /// </summary>
     public partial class MainWindow : Window
     {
-        public MainWindow()
-        {
-            InitializeComponent();
-        }
-
         private void zhaohuan_Click(object sender, RoutedEventArgs e)
         {
-            // 创建 WinForms 桌宠窗口。
+      
             var petForm = new son1();
-
-            // 使用无 Owner 的 Show()，让桌宠成为独立的顶层窗口。
-            // 如果调用 Show(owner)，桌宠会成为主窗口的从属窗口；Windows 会在主窗口
-            // 最小化时自动最小化从属窗口，因此这里不能把 WPF 主窗口设为 Owner。
             petForm.Show();
         }
 

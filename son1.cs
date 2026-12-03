@@ -77,7 +77,6 @@ namespace PetPortal
             // 焦点事件作为补充（窗口真的激活过再失焦时也能触发）
             this.Deactivate += son1_GotFocus;
 
-            // 【新增】空闲检测兜底：每 1 秒检查一次，空闲够久就让它自己走动
             idleCheckTimer = new System.Windows.Forms.Timer();
             idleCheckTimer.Interval = 1000;
             idleCheckTimer.Tick += IdleCheckTimer_Tick;
@@ -85,8 +84,8 @@ namespace PetPortal
 
             //永远在最上面
             this.TopMost = true;
-            //一旦最小化立刻弹回 解决了父窗口一旦最小化子窗口也会跟着最小化的问题
-            
+            //更改标题 
+            this.Text= "桌宠（小狗）"; 
         }
 
         //写一个读图的函数  
@@ -118,13 +117,12 @@ namespace PetPortal
                 if (list.Count > 0)
                 {
                     idleFrames = list.ToArray();
-                    idleIndex = 0;              // 【新增】换动作时从第一帧重新开始，避免帧号越界/错位
-                    j = idleFrames[0];          // 先显示第一帧
-                    this.ClientSize = j.Size;   // 窗口大小按第一帧的尺寸来
+                    idleIndex = 0;               
+                    j = idleFrames[0];           
+                    this.ClientSize = j.Size;    
                 }
                 else
                 {
-                    // 【新增】路径不对时给个提示，方便排查（VS 输出窗口能看到）
                     System.Diagnostics.Debug.WriteLine("没找到帧图：" + lujing);
                 }
             }
@@ -150,12 +148,11 @@ namespace PetPortal
             duqv(GetAnimationFolder("待机"));
         }
 
-        //  找不到帧图的时候当兜底
+        //不知到是那次修改的 反正删了就报错
         private void LoadSingleImage()
         {
             try
             {
-                // 【修改】兜底图应该是程序目录下的一个文件，而不是文件夹
                 string imagePath = Path.Combine(Application.StartupPath, "pet.png");
                 if (File.Exists(imagePath))
                 {

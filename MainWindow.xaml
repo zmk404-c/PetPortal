@@ -8,9 +8,12 @@
         mc:Ignorable="d"
         Title="PawPortal" 
         Height="400"
-        Width="600">
+        Width="600"
+        >
+    
     <Grid>
         <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="200"/>
@@ -27,11 +30,37 @@
             Grid.Row="1"
             HorizontalAlignment="Center"
             />
-        <Button Content="点击召唤桌宠"
-                Width="50"
+        <Border 
+            Grid.Row="3"
+            CornerRadius="10"
+            Background="Gainsboro"
+            Padding="10"
+            Width="90"
+            Height="45"
+            >
+            <Button Content="点击召唤桌宠"
+                Width="70"
                 Height="25"
-                Grid.Row="2"
+                BorderThickness="0" 
                 Click="zhaohuan_Click"
                 />
+        </Border>
+        <!--写一个下拉框-->
+        <Border
+            Grid.Row="2"
+            CornerRadius="10"
+            Background="Gainsboro"
+            Padding="5"
+            Width="200"
+            Height="30"
+            >
+            <ComboBox  
+                  Width="200"
+                  BorderThickness="0" 
+                  >
+                <ComboBoxItem Content="小狗" IsSelected="True"/>
+                <ComboBoxItem Content="敬请期待" IsEnabled="False"/>
+            </ComboBox>
+        </Border>
     </Grid>
 </Window>
